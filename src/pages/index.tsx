@@ -24,7 +24,7 @@ export default function Home() {
         <meta name="twitter:card" content="summary" />
         <meta name="twitter:title" content={seo.title} />
         <meta name="twitter:description" content={seo.description} />
-        <link rel="canonical" href="https://burinboon.github.io/RinlynWealthAllianz/" />
+        <link rel="canonical" href="https://burinboo256.github.io/rinlynwealthallianz/" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -34,7 +34,7 @@ export default function Home() {
               name: 'Rinlyn Wealth — Allianz Ayudhya Insurance Agent',
               description: seo.description,
               telephone: '+66655165497',
-              url: 'https://burinboon.github.io/RinlynWealthAllianz/',
+              url: 'https://burinboo256.github.io/rinlynwealthallianz/',
               address: { '@type': 'PostalAddress', addressCountry: 'TH' },
               contactPoint: {
                 '@type': 'ContactPoint',
